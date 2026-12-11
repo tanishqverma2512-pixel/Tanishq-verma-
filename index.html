@@ -1,117 +1,125 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tanishq Verma | Portfolio</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:#080d0b;color:#f2f5f2;font-family:Arial,sans-serif;line-height:1.6}
-header{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #26352c}
-.logo{font-size:23px;font-weight:bold;color:#b7ff65}
-nav a{color:#ddd;text-decoration:none;margin-left:22px;font-size:14px}
-nav a:hover{color:#b7ff65}
-.hero{min-height:85vh;padding:100px 10%;display:flex;flex-direction:column;justify-content:center}
-.tag{color:#b7ff65;letter-spacing:3px;font-size:13px}
-h1{font-size:clamp(42px,8vw,76px);line-height:1.1;margin:22px 0}
-h1 span,.green{color:#b7ff65}
-.hero p{color:#aab5ae;max-width:570px;font-size:17px}
-.btn{display:inline-block;margin-top:30px;padding:13px 25px;background:#b7ff65;color:#10180e;border-radius:6px;text-decoration:none;font-weight:bold}
-section{padding:75px 10%;border-top:1px solid #26352c}
-h2{font-size:34px;margin-bottom:25px}
-h2 span{color:#b7ff65}
-.desc{color:#aab5ae;max-width:700px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
-.card{background:#111b15;border:1px solid #2b3d30;padding:25px;border-radius:12px}
-.card h3{color:#b7ff65;margin-bottom:12px}
-.card p{color:#aab5ae;font-size:14px}
-.skills{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.skills span{background:#17251a;border:1px solid #536d3e;padding:9px 16px;border-radius:20px;color:#caff9c;font-size:14px}
-a{color:#b7ff65}
-footer{text-align:center;padding:35px;color:#89968c;border-top:1px solid #26352c}
-@media(max-width:600px){header{padding:16px 5%;flex-direction:column;gap:12px}nav a{margin:0 7px;font-size:12px}.hero{padding:80px 7%}section{padding:60px 7%}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090a0c" />
+  <meta name="description" content="Tanishq Verma — Computer Science diploma student and aspiring frontend developer." />
+  <title>Tanishq Verma — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090a0c;--panel:#111317;--panel2:#15181d;--text:#f3f1eb;--muted:#a0a3aa;--line:rgba(255,255,255,.12);--gold:#d9b879;--gold2:#f0d7a5;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 85%);z-index:-1}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.mono,.eyebrow,.tag,.nav a,.number{font-family:"DM Mono",monospace}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:-.06em;font-size:20px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:30px;align-items:center}.navlinks a{font-size:11px;color:#c3c4c7;letter-spacing:.08em;text-transform:uppercase;transition:.2s}.navlinks a:hover{color:var(--gold)}.nav-cta{border:1px solid rgba(217,184,121,.6);padding:11px 16px;border-radius:3px}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px;padding:90px 0 85px;position:relative}.eyebrow{font-size:11px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}.hero h1{font-size:clamp(56px,8.5vw,112px);line-height:.98;letter-spacing:-.085em;margin:28px 0 22px;font-weight:700}.hero h1 em{font-style:normal;color:var(--gold);display:block}.intro{max-width:590px;color:#b4b5ba;font-size:16px;line-height:1.9}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;gap:20px;padding:14px 19px;border:1px solid var(--line);font-size:11px;letter-spacing:.09em;text-transform:uppercase;transition:.25s}.btn.primary{background:var(--gold);color:#17130c;border-color:var(--gold);font-weight:800}.btn:hover{transform:translateY(-3px);border-color:var(--gold)}.hero-note{margin-top:68px;color:#777b82;font:10px "DM Mono",monospace;letter-spacing:.16em}
+    .visual{position:relative;min-height:420px;display:grid;place-items:center}.orbit{width:min(360px,75vw);aspect-ratio:1;border:1px solid rgba(217,184,121,.28);border-radius:50%;position:relative;display:grid;place-items:center;box-shadow:0 0 100px rgba(217,184,121,.07),inset 0 0 70px rgba(217,184,121,.04)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.1);border-radius:50%;inset:28px}.orbit:after{inset:58px;border-style:dashed;animation:spin 35s linear infinite}.monogram{font-size:clamp(100px,16vw,180px);font-weight:800;letter-spacing:-.13em;color:var(--gold);text-shadow:0 0 55px rgba(217,184,121,.2);padding-right:.13em}.orbit-label{position:absolute;right:-18px;bottom:50px;background:#17191d;border:1px solid var(--line);padding:13px 16px;font:10px "DM Mono",monospace;letter-spacing:.1em;color:#d8d8d8}.spark{position:absolute;color:var(--gold);font-size:25px}.s1{top:50px;left:28px}.s2{right:22px;top:90px;font-size:14px}.s3{bottom:35px;left:50px;font-size:13px}@keyframes spin{to{transform:rotate(360deg)}}
+    .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#9a9ca2;font:10px "DM Mono",monospace;letter-spacing:.13em}.strip b{color:var(--gold);font-weight:400}
+    section{padding:110px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:25px;align-items:flex-start;margin-bottom:52px}.section-head h2{font-size:clamp(38px,5vw,64px);line-height:1.05;letter-spacing:-.07em;margin:12px 0 0}.section-head p{max-width:360px;color:var(--muted);font-size:13px;line-height:1.9;margin:20px 0 0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.about-card,.skill-card,.project-card,.edu-card{background:linear-gradient(145deg,#14171b,#0e1013);border:1px solid var(--line);padding:30px}.about-card h3{font-size:22px;letter-spacing:-.04em;margin:0 0 15px}.about-card p{font-size:13px;color:var(--muted);line-height:2;margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.fact{border-top:1px solid var(--line);padding-top:13px}.fact small{display:block;color:#777b82;font:9px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}.fact strong{display:block;font-size:13px;margin-top:6px}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill-card{padding:22px;min-height:125px;transition:.25s}.skill-card:hover,.project-card:hover,.edu-card:hover{border-color:rgba(217,184,121,.55);transform:translateY(-4px)}.skill-card .number{color:var(--gold);font-size:10px}.skill-card h3{font-size:17px;margin:18px 0 0;letter-spacing:-.04em}
+    .journey{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px}.journey-intro{color:var(--muted);font-size:13px;line-height:2;max-width:330px}.edu-card{position:relative}.edu-card+.edu-card{margin-top:14px}.edu-card .status{font:10px "DM Mono",monospace;color:var(--gold);letter-spacing:.12em}.edu-card h3{font-size:23px;margin:13px 0 7px;letter-spacing:-.05em}.edu-card p{color:var(--muted);font-size:12px;margin:0;line-height:1.9}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project-card{min-height:230px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.project-top{display:flex;justify-content:space-between;color:var(--gold);font:10px "DM Mono",monospace}.project-card h3{font-size:25px;letter-spacing:-.05em;margin:30px 0 8px}.project-card p{font-size:12px;color:var(--muted);margin:0;max-width:390px}.project-card .soon{font:10px "DM Mono",monospace;color:#777b82;margin-top:22px}
+    .contact{background:radial-gradient(ellipse at 80% 50%,rgba(217,184,121,.09),transparent 45%)}.contact-inner{display:flex;justify-content:space-between;align-items:flex-end;gap:35px}.contact h2{font-size:clamp(48px,8vw,96px);line-height:.98;letter-spacing:-.085em;margin:18px 0}.contact h2 span{color:var(--gold)}.contact p{color:var(--muted);font-size:13px;max-width:420px;line-height:2}.contact-links{display:flex;flex-direction:column;gap:12px;min-width:220px}.contact-links a{border-bottom:1px solid var(--line);padding:13px 0;display:flex;justify-content:space-between;font:11px "DM Mono",monospace;letter-spacing:.08em}.contact-links a:hover{color:var(--gold)}
+    footer{padding:28px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#777b82;font:9px "DM Mono",monospace;letter-spacing:.12em}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+    @media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}.nav{height:70px}.navlinks{gap:13px}.navlinks a:not(.nav-cta){display:none}.hero{grid-template-columns:1fr;padding:75px 0 55px;gap:5px;min-height:auto}.hero h1{font-size:clamp(58px,16vw,88px)}.visual{min-height:330px}.orbit{width:270px}.section-head{display:block;margin-bottom:32px}.section-head p{margin-top:17px}.about-grid,.journey,.projects{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}section{padding:78px 0}.contact-inner{display:block}.contact-links{margin-top:35px}.strip{font-size:9px}.about-card,.skill-card,.project-card,.edu-card{padding:23px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
 </head>
 <body>
+  <header class="wrap nav">
+    <a class="brand" href="#top">T<span>.</span>VERMA</a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#projects">Projects</a>
+      <a class="nav-cta" href="#contact">Let’s talk ↗</a>
+    </nav>
+  </header>
 
-<header>
-<div class="logo">Tanishq.</div>
-<nav>
-<a href="#about">About</a>
-<a href="#experience">Experience</a>
-<a href="#skills">Skills</a>
-<a href="#contact">Contact</a>
-</nav>
-</header>
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">Computer Science Student / Frontend Development</div>
+        <h1>Ideas into<br><em>digital craft.</em></h1>
+        <p class="intro">Hello, I’m <strong>Tanishq Verma</strong> — a Computer Science diploma student learning to build clean, responsive experiences for the web with HTML, CSS and JavaScript. I’m focused on growing into a frontend developer, one project at a time.</p>
+        <div class="actions"><a class="btn primary" href="#about">Explore my journey <span>↘</span></a><a class="btn" href="#contact">Get in touch <span>↗</span></a></div>
+        <div class="hero-note">SCROLL TO EXPLORE &nbsp; ↓</div>
+      </div>
+      <div class="visual" aria-label="Tanishq Verma monogram">
+        <span class="spark s1">✳</span><span class="spark s2">✦</span><span class="spark s3">✳</span>
+        <div class="orbit"><div class="monogram">TV</div><div class="orbit-label">CURIOUS BY NATURE · BUILDING BY DESIGN</div></div>
+      </div>
+    </div>
 
-<div class="hero">
-<div class="tag">WELCOME TO MY PORTFOLIO</div>
-<h1>Hi, I'm<br><span>Tanishq Verma.</span></h1>
-<p>Computer Science Diploma Student and aspiring Frontend Developer. I love learning new technologies and building my future through code.</p>
-<a class="btn" href="#about">Explore My Portfolio ↗</a>
-</div>
+    <div class="wrap strip"><span><b>01</b> &nbsp; LEARN</span><span><b>02</b> &nbsp; BUILD</span><span><b>03</b> &nbsp; IMPROVE</span><span> A LITTLE LOGIC. A LOT OF CURIOSITY. ✳</span></div>
 
-<section id="about">
-<h2>About <span>Me.</span></h2>
-<p class="desc">I'm Tanishq Verma, a Computer Science Diploma student passionate about technology and web development. I am learning HTML, CSS and JavaScript and working towards becoming a Frontend Developer.</p>
-</section>
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="eyebrow">01 / The person behind the pixels</div><h2>Learning today.<br>Building for tomorrow.</h2></div><p>I’m developing my foundation in computer science while exploring how thoughtful design and code come together to create useful web experiences.</p></div>
+        <div class="about-grid">
+          <article class="about-card reveal"><h3>A little about me.</h3><p>I’m pursuing a Diploma in Computer Science and working toward a career in frontend development. I’m currently strengthening my skills in HTML, CSS and JavaScript, and learning by creating and improving real web pages.</p><div class="facts"><div class="fact"><small>Focus</small><strong>Frontend Development</strong></div><div class="fact"><small>Education</small><strong>CS Diploma</strong></div><div class="fact"><small>Based in</small><strong>India</strong></div><div class="fact"><small>Mindset</small><strong>Always learning</strong></div></div></article>
+          <article class="about-card reveal"><h3>What drives me.</h3><p>I enjoy turning ideas into something people can interact with. My goal is to write clearer code, understand responsive design, and build interfaces that feel simple, polished and easy to use.</p><p style="margin-top:18px;color:var(--gold)">Curiosity → Practice → Progress</p></article>
+        </div>
+      </div>
+    </section>
 
-<section>
-<h2>My <span>Education.</span></h2>
-<div class="cards">
-<div class="card">
-<h3>Diploma in Computer Science</h3>
-<p>Final-year Diploma Student</p>
-</div>
-</div>
-</section>
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="eyebrow">02 / My current toolkit</div><h2>Tools I’m learning<br>to create with.</h2></div><p>A growing skill set. I’m focused on building strong fundamentals and applying them through consistent practice.</p></div>
+        <div class="skills">
+          <article class="skill-card reveal"><span class="number">01 / STRUCTURE</span><h3>HTML5</h3></article>
+          <article class="skill-card reveal"><span class="number">02 / STYLE</span><h3>CSS3</h3></article>
+          <article class="skill-card reveal"><span class="number">03 / INTERACTION</span><h3>JavaScript</h3></article>
+          <article class="skill-card reveal"><span class="number">04 / VERSION CONTROL</span><h3>Git & GitHub</h3></article>
+        </div>
+      </div>
+    </section>
 
-<section id="experience">
-<h2>Work <span>Experience.</span></h2>
-<div class="cards">
-<div class="card">
-<h3>Data Annotation & Quality Control</h3>
-<p>9 Months Experience</p>
-<p>Experience in data annotation and quality checking.</p>
-</div>
-</div>
-</section>
+    <section id="journey">
+      <div class="wrap journey">
+        <div class="reveal"><div class="eyebrow">03 / Education & growth</div><h2 style="font-size:clamp(40px,5vw,62px);line-height:1.05;letter-spacing:-.07em;margin:15px 0 22px">The path<br>so far.</h2><p class="journey-intro">Building a foundation in computer science and turning what I learn into practical frontend skills.</p></div>
+        <div>
+          <article class="edu-card reveal"><div class="status">IN PROGRESS / DIPLOMA</div><h3>Diploma in Computer Science</h3><p>Currently pursuing my diploma in Computer Science, developing a foundation in computing while learning frontend development.</p></article>
+          <article class="edu-card reveal"><div class="status">COMPLETED / 2024</div><h3>10th Standard</h3><p>Completed secondary school education in 2024.</p></article>
+        </div>
+      </div>
+    </section>
 
-<section id="skills">
-<h2>My <span>Skills.</span></h2>
-<p class="desc">Technologies I am learning and developing my skills in.</p>
-<div class="skills">
-<span>HTML</span>
-<span>CSS</span>
-<span>JavaScript</span>
-<span>Computer Science</span>
-<span>Data Annotation</span>
-<span>Quality Control</span>
-</div>
-</section>
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="eyebrow">04 / Selected work</div><h2>From learning<br>to making.</h2></div><p>This portfolio is the beginning of my project journey. More work will be added here as I build and learn.</p></div>
+        <div class="projects">
+          <article class="project-card reveal"><div class="project-top"><span>PROJECT / 001</span><span>HTML · CSS · JS</span></div><div><h3>Personal Portfolio</h3><p>A responsive portfolio website designed to introduce my skills, learning journey and goals as an aspiring frontend developer.</p><div class="soon">YOU’RE EXPLORING IT RIGHT NOW ↗</div></div></article>
+          <article class="project-card reveal"><div class="project-top"><span>PROJECT / 002</span><span>IN PROGRESS</span></div><div><h3>What’s next?</h3><p>I’m working toward building more small web projects to practice layouts, responsive design and JavaScript interactions.</p><div class="soon">MORE PROJECTS COMING SOON ✳</div></div></article>
+        </div>
+      </div>
+    </section>
 
-<section id="contact">
-<h2>Let's <span>Connect.</span></h2>
-<p class="desc">Interested in connecting or discussing opportunities? Reach out to me.</p>
-<div class="cards">
-<div class="card">
-<h3>Email</h3>
-<a href="mailto:tanishqverma2512@gmail.com">Contact Me ↗</a>
-</div>
-<div class="card">
-<h3>GitHub</h3>
-<a href="https://github.com/tanishqverma2512-pixel">Visit GitHub ↗</a>
-</div>
-<div class="card">
-<h3>LinkedIn</h3>
-<a href="https://www.linkedin.com/in/tanishq-verma-0236a1440/">Connect ↗</a>
-</div>
-</div>
-</section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div class="reveal"><div class="eyebrow">05 / Let’s connect</div><h2>Let’s build<br><span>what’s next.</span></h2><p>I’m open to learning opportunities, collaborations and connecting with people in tech. If you’d like to talk, feel free to reach out.</p></div>
+        <div class="contact-links reveal">
+          <a href="mailto:tanishqverma2512@gmail.com">EMAIL ME <span>↗</span></a>
+          <a href="https://github.com/tanishqverma2512-pixel" target="_blank" rel="noopener">GITHUB <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/tanishq-verma-0236a1440" target="_blank" rel="noopener">LINKEDIN <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<footer>© 2026 Tanishq Verma | Built with passion.</footer>
-
+  <footer class="wrap"><span>© 2026 TANISHQ VERMA</span><span>DESIGNED & BUILT WITH CARE ✳</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
 </body>
 </html>
